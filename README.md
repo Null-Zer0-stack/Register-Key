@@ -1,0 +1,1 @@
+simple C++ app ability to creates key in registry usually malwares use this method to create their own keys in your windows registry.this app only made for testing against my own Anti-virus see whether my av be able to detects or not.made it for educational purposes only !
